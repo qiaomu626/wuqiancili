@@ -1,8 +1,8 @@
 {
-  "code": 13,
-  "version": "1.13",
-  "url": "https://github.com/qiaomu626/shizileyuan/releases/latest/download/ZiLeYuan-v2.5.apk",
-  "notes": "修复若干问题。\n更新后如有问题请联系作者。",
+  "code": 15,
+  "version": "1.15",
+  "url": "https://github.com/qiaomu626/wuqiancili/releases/latest/download/cili-v1.15.apk",
+  "notes": "1. 修复搜索结果偶尔空白的问题。\n2. 备用域名切换更快。\n3. 更新后如有问题请联系作者。",
   "force": false,
-  "snoozeDays": 1
+  "snoozeDays": 2
 }
