@@ -1,8 +1,8 @@
 {
-  "code": 15,
+  "code": 16,
   "version": "1.15",
-  "url": "https://github.com/qiaomu626/wuqiancili/releases/latest/download/cili-v1.15.apk",
-  "notes": "1. 修复搜索结果偶尔空白的问题。\n2. 备用域名切换更快。\n3. 更新后如有问题请联系作者。",
+  "url": "https://pan.quark.cn/s/08a1f4860d3d?pwd=V1VE",
+  "notes": "1. 新增备用源。\n2. 搜索源全部失效时从发布页 获取最新地址与备用地址。\n3. 更新后如有问题请联系作者。",
   "force": false,
   "snoozeDays": 2
 }
