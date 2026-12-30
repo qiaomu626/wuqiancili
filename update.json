@@ -1,6 +1,6 @@
 {
-  "code": 22,
-  "version": "1.21",
+  "code": 23,
+  "version": "1.22",
   "url": "https://pan.quark.cn/s/799ca9309097",
   "notes": "1. 新增 ug（磁力多）、xbtbt（x磁搜）二个来源。\n2. 搜索源全部失效时从发布页 获取最新地址与备用地址。\n3. 更新后如有问题请联系作者。",
   "force": false,
